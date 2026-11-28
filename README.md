@@ -1,7 +1,11 @@
 # Timur | Developer
 ## Certifications
 
-[![Cisco Introduction to Modern AI](https://images.credly.com/size/680x680/images/e2d12302-10f9-40d4-8ff1-066a7008b61d/blob)](https://www.credly.com/badges/6fd0d7d4-99bd-4fc1-bbdd-473996e47225/public_url)
+<p>
+  <a href="https://www.credly.com/badges/6fd0d7d4-99bd-4fc1-bbdd-473996e47225/public_url">
+    <img src="https://images.credly.com/size/680x680/images/e2d12302-10f9-40d4-8ff1-066a7008b61d/blob" width="100" alt="Cisco Introduction to Modern AI"/>
+  </a>
+</p>
 
 I'm a developer interested in machine learning, data science, backend development, and computer vision.
 
