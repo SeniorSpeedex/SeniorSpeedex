@@ -1,10 +1,7 @@
 # Timur | Developer
 ## Certifications
 
-[![Cisco Badge](https://images.credly.com/size/150x150/images/)](https://www.credly.com/badges/6fd0d7d4-99bd-4fc1-bbdd-473996e47225/public_url)
-
-[View Cisco Credential](https://www.credly.com/badges/6fd0d7d4-99bd-4fc1-bbdd-473996e47225/public_url)
-
+[![Cisco Badge](https://camo.githubusercontent.com/2ae4e19d5368d4a10847f95cd2c47063b650faa5926e10dd470663e354977f55/68747470733a2f2f696d616765732e637265646c792e636f6d2f73697a652f313530783135302f696d616765732f)](https://www.credly.com/badges/6fd0d7d4-99bd-4fc1-bbdd-473996e47225/public_url)
 
 I'm a developer interested in machine learning, data science, backend development, and computer vision.
 
