@@ -1,55 +1,120 @@
-# Hi there! 👋
+# Timur | Developer
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-![Scikit-Learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white)
+I'm a developer interested in machine learning, data science, backend development, and computer vision.
 
-My name is Timur, and I’m a Python developer focused on building intelligent solutions using machine learning, as well as backend applications.
+I mainly work with Python and also use C++, Go, and JavaScript. Most of my projects are related to data processing, AI applications, web services, and automation.
 
-## Technologies I work with
+I like exploring different technologies and using them to build practical things.
 
-![Notebook](https://img.shields.io/badge/Jupyter-F37626.svg?&style=for-the-badge&logo=Jupyter&logoColor=white)
-![PyCharm](https://img.shields.io/badge/pycharm-143?style=for-the-badge&logo=pycharm&logoColor=black&color=black&labelColor=green)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+---
 
+## Areas of Interest
 
-## Core skills
+- **Machine Learning:** predictive models, classification, model evaluation, and explainable AI.
+- **Data Science:** data processing, analysis, feature engineering, and visualization.
+- **Backend Development:** REST APIs, asynchronous applications, and Telegram bots.
+- **Computer Vision:** object detection, image recognition, and image similarity.
+- **NLP:** language models, speech recognition, and document processing.
 
-### Python & Golang
+---
 
-I use Python as my main language and also work with Golang at a junior level. I apply them for scripting, backend systems, and ML-related tasks.
+## Tech Stack
 
-### Machine Learning Engineering
+### Languages
 
-My ML experience goes beyond simply applying ready-made models. I work with popular libraries and frameworks such as:
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-- NumPy  
-- Pandas  
-- Scikit-Learn  
-- TensorFlow  
-- Keras  
+### Machine Learning & AI
 
-### Intelligent Solutions Development
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![CatBoost](https://img.shields.io/badge/CatBoost-FFCC00?style=for-the-badge&logoColor=black)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![SHAP](https://img.shields.io/badge/SHAP-6A5ACD?style=for-the-badge&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logoColor=white)
 
-By combining Python frameworks and machine learning, I build systems that automate processes, make predictions, process text, and solve real-world tasks.
+### Data Science
 
-### Data Visualization
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
-I actively use visualization tools such as Matplotlib and Seaborn to present results clearly and effectively.
+### Backend & Web
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![aiohttp](https://img.shields.io/badge/aiohttp-2C5BB4?style=for-the-badge&logoColor=white)
+![aiogram](https://img.shields.io/badge/aiogram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)
+![TensorFlow.js](https://img.shields.io/badge/TensorFlow.js-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+
+### Databases & Search
+
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logoColor=white)
+
+### NLP & Computer Vision
+
+![Whisper](https://img.shields.io/badge/Whisper-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Pillow](https://img.shields.io/badge/Pillow-3776AB?style=for-the-badge&logoColor=white)
+
+### Tools
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white)
+
+---
 
 ## Projects
 
-You can explore my projects in my GitHub 
+### [ExoAI — Exoplanet Analysis](https://github.com/SeniorSpeedex/-MAIN-REPO-exoplanets_ai-final-)
+
+An ML project developed for NASA Space Apps Challenge 2025. It explores machine learning approaches to exoplanet candidate analysis, with data processing, predictive models, and an interactive application.
+
+**Stack:** Python, CatBoost, Scikit-learn, SHAP, Pandas, FastAPI, Plotly, Docker.
+
+### [Q&A Bot CP — Telegram AI Assistant](https://github.com/SeniorSpeedex/Q-A_BOT_CP)
+
+A Telegram bot that integrates locally hosted language models and speech recognition. Includes asynchronous bot functionality and document processing.
+
+**Stack:** Python, aiogram, PyTorch, Transformers, Ollama, Whisper, Qdrant, MongoDB, Docker.
+
+### [CarDetect — Vehicle Detection](https://github.com/SeniorSpeedex/cardetect)
+
+A browser-based application for detecting vehicles in video using a pre-trained object detection model.
+
+**Stack:** JavaScript, TensorFlow.js, COCO-SSD, HTML5 Canvas, HTML5 Video API.
+
+### [Semantic Image Similarity Search](https://github.com/SeniorSpeedex/SITE-RKN)
+
+A web application for comparing images using feature representations from a pretrained neural network.
+
+**Stack:** Python, Flask, TensorFlow, Keras, VGG16, NumPy, Pandas, Pillow.
+
+---
+
+## About
+
+I work on projects involving machine learning, data analysis, backend development, and AI-powered applications.
+
+I'm interested in understanding how technologies work internally, trying different approaches, and applying what I learn in practical projects.
+
+---
 
 ## Contact
 
-If you have interesting opportunities or projects related to machine learning or backend development, feel free to reach out.
+**Email:** timurfix21@gmail.com
 
-Email: timurfix21@gmail.com
-
-Thanks for visiting 🙂
+**GitHub:** [@SeniorSpeedex](https://github.com/SeniorSpeedex)
