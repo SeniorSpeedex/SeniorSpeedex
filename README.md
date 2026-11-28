@@ -5,6 +5,9 @@
   <a href="https://www.credly.com/badges/6fd0d7d4-99bd-4fc1-bbdd-473996e47225/public_url">
     <img src="https://images.credly.com/size/680x680/images/e2d12302-10f9-40d4-8ff1-066a7008b61d/blob" width="100" alt="Cisco Introduction to Modern AI"/>
   </a>
+  <a href="https://www.credly.com/badges/6672d955-ec95-4184-aa17-7a1fba66b4e0/public_url">
+    <img src="https://images.credly.com/size/680x680/images/b38a42e0-dc58-4ce2-b6c0-28d978e8aaad/image.png" width="100" alt="Cisco Introduction to Data Science"/>
+  </a>
 </p>
 
 I'm a developer interested in machine learning, data science, backend development, and computer vision.
